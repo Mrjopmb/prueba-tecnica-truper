@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    url: jdbc:h2:mem:ordenes;
+
+  jpa:
+    hibernate:
+        ddl-auto: create-drop
+
+app:
+  usuario:
+    password: "AQUI VA LA CONTRASEÑA DEL USUARIO - REEMPLAZAR POR CADENA VALIDA"
+  admin:
+    password: "AQUI VA LA CONTRASEÑA DEL ADMIN - REEMPLAZAR POR CADENA VALIDA"
+
+jwt:
+    secret: "AQUI VA EL TOKEN - REEMPLAZAR POR CADENA VALIDA"
+    expiration: 360
